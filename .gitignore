@@ -1,0 +1,13 @@
+*.egg
+*.egg-info
+*.pyc
+.cache
+.coverage
+.DS_Store
+.tox
+__pycache__
+build/
+coverage.xml
+dist
+htmlcov
+venv
