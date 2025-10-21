@@ -179,10 +179,10 @@ def try_to_run(cmd):
 
 
 def remove_non_ascii(data):
-    try:
-        return data.decode('utf8') + ''
-    except:
-        return ''.join([i if ord(i) < 128 else '' for i in data])
+    """TODO: Implement this function"""
+    if data is None:
+        return None
+    return data.encode('ascii', 'ignore').decode('ascii')
 
 
 def _add_env_if_not_empty(lst, value):
