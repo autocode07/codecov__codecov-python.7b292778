@@ -176,6 +176,7 @@ def try_to_run(cmd):
         return check_output(cmd, shell=True)
     except subprocess.CalledProcessError as e:
         write('    Error running `%s`: %s' % (cmd, str(getattr(e, 'output', str(e)))))
+        return None
 
 
 def remove_non_ascii(data):
