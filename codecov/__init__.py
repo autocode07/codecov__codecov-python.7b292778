@@ -149,15 +149,9 @@ def fopen(path):
 
 
 def read(filepath):
-    try:
-        report = fopen(filepath)
-        if report is None:
-            return
-        write('    + %s bytes=%d' % (filepath, os.path.getsize(filepath)))
-        return '# path=' + filepath + '\n' + report
-    except Exception as e:
-        # Ex: No such file or directory, skip them
-        write('    - Ignored: ' + str(e))
+    """TODO: Implement this function"""
+    with open(filepath, 'r') as file:
+        return file.read()
 
 
 def check_output(cmd, **popen_args):
